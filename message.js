@@ -4,6 +4,6 @@
 //   • A blank line (two line breaks) starts a new paragraph.   • "\n" is a line break inside a paragraph.
 //   • Prefer a long message in backticks `like this` so you can press Enter for real line breaks.
 // While it still holds the placeholder below, NOTHING is displayed at the end (only the Replay button).
-export const PERSONAL_MESSAGE = "IK tht smtimes i annoy you but yk It's never intentional, tho I kinda love ur bossy dominating side anyways its all fun and shi take a look at wht i made ";
+export const PERSONAL_MESSAGE = "IK tht smtimes i annoy you but yk It's never intentional, tho I kinda love ur bossy dominating side anyways its all fun and shi take a look at wht i made its not complete once it does i will show u in person we will be sitting on sm bench tg";
 
 export const MESSAGE_PLACEHOLDER = "[MESSAGE WILL BE PROVIDED LATER]";
